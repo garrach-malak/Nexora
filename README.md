@@ -1,11 +1,24 @@
-<div align="center">
+# NEXORA — Learn Together. Grow Together.
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+NEXORA is an educational web platform combining cybersecurity awareness, student productivity, structured study tools, and real-time multiplayer challenges.
 
-  <h1>Built with AI Studio</h2>
+## Option 1: Open Directly in Your Browser (Zero Setup)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Extract the `.zip` folder anywhere on your computer.
+2. Double-click **`NEXORA-OPEN-IN-BROWSER.html`** (or `index.html`) to open NEXORA directly in Chrome, Edge, Firefox, or Safari.
+3. All modules (Dashboard, CyberShield, StudentHub, AI Corner, and Challenge Arena Solo + Multi-Tab Live Rooms) run directly in your browser with local persistence.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Option 2: Full-Stack Multi-Device Server (Node.js 22+)
 
-</div>
+To host live multiplayer rooms across separate computers/phones with SQLite persistence:
+
+1. Extract the `.zip` folder and open a terminal inside the `nexora` directory.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the server:
+   ```bash
+   npm run dev
+   ```
+4. Open `http://localhost:3000` in your browser.
